@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-tiktok-user-api",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Scrape TikTok Profile feeds with NO watermarks! Get video URLs, descriptions, music, stats, and more.  Extract data by username, URL, or User ID.  Control output with a limit. #tiktok #scraper #nowatermark",
 	"keywords": [
 		"n8n-community-node-package",
